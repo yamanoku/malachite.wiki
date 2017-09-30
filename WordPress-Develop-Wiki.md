@@ -1,5 +1,35 @@
 # WordPress Develop Wiki
 
+## Directory Tree
+
+```
+theme/
+├── 404.php
+├── comments.php
+├── editor-style.css
+├── footer.php
+├── functions.php
+├── header.php
+├── images
+│   ├── header-image.jpg
+│   ├── noimage-side.jpg
+│   ├── noimage.jpg
+│   ├── search.png
+│   ├── search@2x.png
+│   ├── select_button.png
+│   └── select_button@2x.png
+├── index.php
+├── js
+│   └── jquery.fitvids.js
+├── page.php
+├── reset.css
+├── screenshot.png
+├── search.php
+├── sidebar.php
+├── single.php
+└── style.css
+```
+
 ## Page Templete
 
 | File | Description |
