@@ -1,5 +1,27 @@
 # Wordpress開発wiki
 
+## ファイル構成
+
+```
+theme/
+├ images/
+├ js/
+├ 404.php
+├ comments.php
+├ editor-style.css
+├ footer.php
+├ functions.php
+├ header.php
+├ index.php
+├ page.php
+├ reset.css
+├ screenshot.png
+├ search.php
+├ sidebar.php
+├ single.php
+└ style.css
+```
+
 ## ページテンプレート
 
 | ファイル | 説明 |
