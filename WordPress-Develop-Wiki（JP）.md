@@ -14,6 +14,15 @@ theme/
 │   ├── header-image.jpg
 │   ├── noimage-side.jpg
 │   ├── noimage.jpg
+│   ├── sample
+│   │   ├── sample_custom-menu.png
+│   │   ├── sample_customize.png
+│   │   ├── sample_eye-catching.png
+│   │   ├── sample_header.png
+│   │   ├── sample_malachite.jpg
+│   │   ├── sample_page.jpg
+│   │   ├── sample_thumnails.png
+│   │   └── sample_widgets.png
 │   ├── search.png
 │   ├── search@2x.png
 │   ├── select_button.png
@@ -21,6 +30,7 @@ theme/
 ├── index.php
 ├── js
 │   └── jquery.fitvids.js
+├── malachite
 ├── page.php
 ├── reset.css
 ├── screenshot.png
